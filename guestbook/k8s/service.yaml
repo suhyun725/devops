@@ -9,4 +9,4 @@ spec:
   ports:
     - port: 80 # 서비스 포트
       targetPort: 5000 # Pod (컨테이너) 포트
-      nodePort: 30080 # 외부 접속 포트
+      nodePort: 30090 # 외부 접속 포트
